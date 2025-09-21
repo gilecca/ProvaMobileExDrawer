@@ -1,10 +1,10 @@
 import React from 'react';
 import { View, Text, Image, StyleSheet, Button } from 'react-native';
-import type { NativeStackScreenProps } from '@react-navigation/native-stack';
-import { StackParamList } from '../navigations/NavegacaoStack';
+import type { DrawerScreenProps } from '@react-navigation/drawer';
+import { DrawerParamList } from '../navigations/NavegacaoDrawer';
 
 // 3. Redefina as Props
-type Props = NativeStackScreenProps<StackParamList, 'Detalhes'>;
+type Props = DrawerScreenProps<DrawerParamList, 'Detalhes'>;
 
 export function DetalhesScreen({ route, navigation }: Props) {
 

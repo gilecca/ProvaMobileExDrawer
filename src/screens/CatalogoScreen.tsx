@@ -1,12 +1,12 @@
 import React from 'react';
 import { View, Text, FlatList, Image, TouchableOpacity, StyleSheet } from 'react-native';
 import { DADOS_PRODUTOS } from '../data/produtos';
-import type { NativeStackScreenProps } from '@react-navigation/native-stack';
-import { StackParamList } from '../navigations/NavegacaoStack';
-import { Produto } from '../navigations/NavegacaoStack';
+import type { DrawerScreenProps } from '@react-navigation/drawer';
+import { DrawerParamList } from '../navigations/NavegacaoDrawer';
+import { Produto } from '../navigations/NavegacaoDrawer';
 
 
-type Props = NativeStackScreenProps<StackParamList, 'Catalogo'>;
+type Props = DrawerScreenProps<DrawerParamList, 'Catalogo'>;
 
 export function CatalogoScreen({ navigation }: Props) {
   

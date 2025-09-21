@@ -1,9 +1,16 @@
 import { createDrawerNavigator } from '@react-navigation/drawer';
 import { CatalogoScreen } from '../screens/CatalogoScreen';
 import { DetalhesScreen } from '../screens/DetalhesScreen';
-import { Produto } from './NavegacaoStack'; // Reutilizando o tipo
 
-// 1. Defina e exporte a lista de parâmetros para o Drawer
+export type Produto = {
+  id: string;
+  nome: string;
+  preco: string;
+  imagem: string;
+  detalhes: string;
+}
+
+
 export type DrawerParamList = {
   Catalogo: undefined;
   Detalhes: { produto: Produto };
