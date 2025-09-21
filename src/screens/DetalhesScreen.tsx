@@ -1,18 +1,13 @@
 import React from 'react';
 import { View, Text, Image, StyleSheet, Button } from 'react-native';
-import type { BottomTabBarButtonProps, BottomTabScreenProps } from '@react-navigation/bottom-tabs';
-import { TabParamList } from '../navigations/NavegacaoTabs';
+import type { NativeStackScreenProps } from '@react-navigation/native-stack';
+import { StackParamList } from '../navigations/NavegacaoStack';
 
 // 3. Redefina as Props
-type Props = BottomTabScreenProps<TabParamList, 'Detalhes'>;
+type Props = NativeStackScreenProps<StackParamList, 'Detalhes'>;
 
 export function DetalhesScreen({ route, navigation }: Props) {
 
-    if (!route.params) {
-    // Pode ser a tela de placeholder que criamos ou apenas uma mensagem.
-    return <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center'}}><Text>Clique em um produto no catálogo.</Text></View>
-  }
-  
   const { produto } = route.params;
 
   return (

@@ -1,15 +1,15 @@
 import React from 'react';
 import { View, Text, FlatList, Image, TouchableOpacity, StyleSheet } from 'react-native';
 import { DADOS_PRODUTOS } from '../data/produtos';
-import type { BottomTabScreenProps } from '@react-navigation/bottom-tabs';
-import { TabParamList } from '../navigations/NavegacaoTabs';
+import type { NativeStackScreenProps } from '@react-navigation/native-stack';
+import { StackParamList } from '../navigations/NavegacaoStack';
 import { Produto } from '../navigations/NavegacaoStack';
 
 
-type Props = BottomTabScreenProps<TabParamList, 'Catalogo'>;
+type Props = NativeStackScreenProps<StackParamList, 'Catalogo'>;
 
 export function CatalogoScreen({ navigation }: Props) {
-  // O resto do código da tela não muda...
+  
   const renderItem = ({ item }: { item: Produto }) => (
     <TouchableOpacity
       style={styles.card}
